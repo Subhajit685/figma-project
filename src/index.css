@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap");
+
+@theme {
+  --color-primary: #d80000;
+  --color-primary-dark: #a00000;
+  --font-sans: "Outfit", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased font-sans bg-white text-gray-900;
+  }
+}
